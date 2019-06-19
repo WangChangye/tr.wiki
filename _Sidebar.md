@@ -1,2 +1,2 @@
--  [FYI](FYI.html)
+-  [FYI](FYI)
 -  hkkkkkkkkkkkkkk
